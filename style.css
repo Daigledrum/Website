@@ -118,6 +118,11 @@ body {
     filter: contrast(1.35) saturate(1.25) brightness(1.08);
 }
 
+.image-row img.mnb-logo {
+    width: min(25%, 200px);
+    flex: 0 1 150px;
+}
+
 .content iframe {
     aspect-ratio: 16 / 9;
     border: 0;
